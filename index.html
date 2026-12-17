@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joyeria Nilo</title>
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+ 
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">Nilo</a>
+    <nav class="nav-links">
+      <a href="#catalogo">Colección</a>
+      <a href="#artesania">Artesanía</a>
+      <a href="#citas">Citas</a>
+    </nav>
+    <div class="nav-actions">
+      <input type="text" id="searchInput" placeholder="Buscar joya..." aria-label="Buscar joya" />
+      <button id="openCartBtn" class="cart-btn" aria-label="Abrir carrito">
+        Carrito (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Alta Joyería Contemporánea</p>
+      <h1>Elegancia eterna esculpida en oro</h1>
+      <p class="hero-desc">
+        Piezas diseñadas a mano con oro de 18k y gemas éticamente seleccionadas para trascender generaciones.
+      </p>
+      <a href="#catalogo" class="btn btn-primary">Explorar Colección</a>
+    </div>
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"
+        alt="Collar de oro Aurora"
+      />
+    </div>
+  </section>
+
+
+  <section id="catalogo" class="section">
+    <div class="section-header">
+      <p class="eyebrow">Colección 2026</p>
+      <h2>Piezas Seleccionadas</h2>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-category="todos">Todos</button>
+      <button class="filter-btn" data-category="anillos">Anillos</button>
+      <button class="filter-btn" data-category="collares">Collares</button>
+      <button class="filter-btn" data-category="aretes">Aretes</button>
+      <button class="filter-btn" data-category="pulseras">Pulseras</button>
+    </div>
+
+    <div id="productGrid" class="product-grid">
+     
+    </div>
+  </section>
+
+
+  <section id="artesania" class="section craftsmanship">
+    <div class="craft-image">
+      <img
+        src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=80"
+        alt="Artesanía en joyería"
+      />
+    </div>
+    <div class="craft-text">
+      <p class="eyebrow">Nuestra Artesanía</p>
+      <h2>Tradición orfebre y precisión</h2>
+      <p>
+        Cada pieza pasa por más de 40 horas de trabajo manual en nuestro taller. Garantizamos trazabilidad ética en cada diamante, esmeralda y zafiro, respaldado por nuestra garantía vitalicia de mantenimiento.
+      </p>
+      <ul class="craft-list">
+        <li>Oro sólido de 18 quilates certificado</li>
+        <li>Gemas naturales de origen responsable</li>
+        <li>Grabado personalizado y ajuste a medida</li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <section id="citas" class="section appointment">
+    <div class="section-header">
+      <p class="eyebrow">Atención Exclusiva</p>
+      <h2>Reserva una cita privada</h2>
+    </div>
+    <form id="appointmentForm" class="appointment-form">
+      <input type="text" id="clientName" placeholder="Nombre completo" required />
+      <input type="email" id="clientEmail" placeholder="Correo electrónico" required />
+      <input type="date" id="appointmentDate" required />
+      <button type="submit" class="btn btn-primary">Confirmar Cita</button>
+    </form>
+    <p id="appointmentMessage" class="form-message"></p>
+  </section>
+
+  
+  <footer class="footer">
+    <p> Joyeria Nilo </p>
+  </footer>
+
+  
+  <div id="cartOverlay" class="cart-overlay"></div>
+  <aside id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>Tu Carrito</h3>
+      <button id="closeCartBtn" class="close-btn" aria-label="Cerrar carrito">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button id="checkoutBtn" class="btn btn-primary btn-full">Finalizar Pedido</button>
+    </div>
+  </aside>
+
+ 
+  <script src="nilo.js"></script>
+</body>
+</html>
